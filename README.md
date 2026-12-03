@@ -138,9 +138,8 @@ For JSPM users:
 
 ## Deployment
 
-- Run the **Bump tslib** GitHub workflow and choose patch, minor, or major
-- Review and squash-merge the generated version-bump PR
-- The release runs automatically: tag, build, publish to npm, and create a GitHub release with generated notes
+- Send a PR that changes the `version` field in `package.json`
+- Once it is merged, the release pipeline (`build/azure-pipelines/release.yml`) builds, publishes to npm, tags the release, and creates a GitHub release with generated notes
 
 # Contribute
 
